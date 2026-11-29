@@ -1,33 +1,22 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-11-28  
-Generated at: 2026-11-28 06:02:27 UTC
+Date: 2026-11-29  
+Generated at: 2026-11-29 06:02:01 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-133) (DIS-133) - Urgent and unassigned; Todo (unstarted) since Nov 24 (~3d 15h), with another customer report on Nov 27 of two crews at one job. No linked or confidently correlated code or PR found.
-
-🍏 **Cleanup**
-
-[**Let dispatchers filter the board by certification**](https://linear.app/tidebreak-demo/issue/DIS-131) (DIS-131) - Sitting with Tom for 2 working days; Cleanup since Nov 26: [#113](https://github.com/tidebreak-demo/dispatch-api/pull/113) merged Nov 26 (~1d 15h), but the story remains In Review (started Nov 20, ~7d 15h) with no state correction since the merge.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-129 Two-person sign-off on regulated jobs](https://linear.app/tidebreak-demo/issue/DIS-129/two-person-sign-off-on-regulated-jobs)
+No lead message was delivered.
 
 ## Developer messages
 
-### Priya Raman
+### Maya Ortiz
 
 🚧 **Needs your next move**
 
-[**Persist board filters per user**](https://linear.app/tidebreak-demo/issue/DIS-130) - Dan's question on [PR #95](https://github.com/tidebreak-demo/dispatch-web/pull/95) still has no follow-up after your Nov 25 answer; could you nudge him or ask another reviewer?
+[**Record every partner webhook attempt**](https://linear.app/tidebreak-demo/issue/DIS-132) - [The PR](https://github.com/tidebreak-demo/dispatch-api/pull/116) has had no human review since Nov 26. Could you nudge Dan or request another reviewer?
 
 Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
