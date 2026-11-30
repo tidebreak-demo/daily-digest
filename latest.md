@@ -1,24 +1,25 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-11-29  
-Generated at: 2026-11-29 06:02:01 UTC
+Date: 2026-11-30  
+Generated at: 2026-11-30 06:02:38 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Record every partner webhook attempt**](https://linear.app/tidebreak-demo/issue/DIS-132) (DIS-132) - Sitting with Maya for 1 working day; you're the requested reviewer on [#116](https://github.com/tidebreak-demo/dispatch-api/pull/116), open since Nov 26 (~3 days 14 hours) with no human review. DIS-132 has been In Progress since Nov 26 (~3 days 15 hours), with no substantive code commits since Nov 26.
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-131 Let dispatchers filter the board by certification](https://linear.app/tidebreak-demo/issue/DIS-131/let-dispatchers-filter-the-board-by-certification)
 
 ## Developer messages
 
-### Maya Ortiz
-
-🚧 **Needs your next move**
-
-[**Record every partner webhook attempt**](https://linear.app/tidebreak-demo/issue/DIS-132) - [The PR](https://github.com/tidebreak-demo/dispatch-api/pull/116) has had no human review since Nov 26. Could you nudge Dan or request another reviewer?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
