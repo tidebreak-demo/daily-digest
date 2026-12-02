@@ -1,24 +1,25 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-01  
-Generated at: 2026-12-01 06:01:49 UTC
+Date: 2026-12-02  
+Generated at: 2026-12-02 06:01:56 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Warn the crew before a shift handover drops their notes**](https://linear.app/tidebreak-demo/issue/DIS-134) (DIS-134) - Sitting with Priya for 1 working day; In Progress since Nov 28 (~3.5 days), with [#80](https://github.com/tidebreak-demo/crew-mobile/pull/80) open since Nov 28. Dan requested changes on Nov 28; no substantive code or reply since.
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-132 Record every partner webhook attempt](https://linear.app/tidebreak-demo/issue/DIS-132/record-every-partner-webhook-attempt)
 
 ## Developer messages
 
-### Priya Raman
-
-🚧 **Needs your next move**
-
-[**Warn the crew before a shift handover drops their notes**](https://linear.app/tidebreak-demo/issue/DIS-134) - Dan asked on [PR #80](https://github.com/tidebreak-demo/crew-mobile/pull/80) to scope the warning to actual handovers, and there has been no author response. Could you update it to that scope or reply with your plan?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
