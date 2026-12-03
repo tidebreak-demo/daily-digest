@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-02  
-Generated at: 2026-12-02 06:01:56 UTC
+Date: 2026-12-03  
+Generated at: 2026-12-03 06:02:56 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,10 +12,9 @@ Generated at: 2026-12-02 06:01:56 UTC
 
 🚧 **Worth a look**
 
-[**Warn the crew before a shift handover drops their notes**](https://linear.app/tidebreak-demo/issue/DIS-134) (DIS-134) - Sitting with Priya for 1 working day; In Progress since Nov 28 (~3.5 days), with [#80](https://github.com/tidebreak-demo/crew-mobile/pull/80) open since Nov 28. Dan requested changes on Nov 28; no substantive code or reply since.
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-138) (DIS-138) - Urgent and unassigned; Todo (unstarted) since Nov 29 (~3.5 days). Priya reported another duplicate overnight on Dec 2; one customer has been billed twice and finance has noticed. No linked or confidently correlated PR found.
 
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-132 Record every partner webhook attempt](https://linear.app/tidebreak-demo/issue/DIS-132/record-every-partner-webhook-attempt)
+[**Virtualise the schedule board rows**](https://linear.app/tidebreak-demo/issue/DIS-135) (DIS-135) - In Progress since Nov 29 (~3.5 days); you're the reviewer on [#101](https://github.com/tidebreak-demo/dispatch-web/pull/101). You requested changes on Nov 29; Maya replied Nov 30 with profiling evidence and a print-path compromise, and Tom proposed depot pagination on Dec 2. The scope choice remains open, with no substantive code movement since Nov 29.
 
 ## Developer messages
 
