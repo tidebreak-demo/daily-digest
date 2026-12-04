@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-03  
-Generated at: 2026-12-03 06:02:56 UTC
+Date: 2026-12-04  
+Generated at: 2026-12-04 06:02:28 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,9 +12,10 @@ Generated at: 2026-12-03 06:02:56 UTC
 
 🚧 **Worth a look**
 
-[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-138) (DIS-138) - Urgent and unassigned; Todo (unstarted) since Nov 29 (~3.5 days). Priya reported another duplicate overnight on Dec 2; one customer has been billed twice and finance has noticed. No linked or confidently correlated PR found.
+[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-139) (DIS-139) - Urgent and unassigned; a third same-model handset failure was reported Dec 3. Todo since Nov 30 (~4 days), with no code activity or reviewable fix.
 
-[**Virtualise the schedule board rows**](https://linear.app/tidebreak-demo/issue/DIS-135) (DIS-135) - In Progress since Nov 29 (~3.5 days); you're the reviewer on [#101](https://github.com/tidebreak-demo/dispatch-web/pull/101). You requested changes on Nov 29; Maya replied Nov 30 with profiling evidence and a print-path compromise, and Tom proposed depot pagination on Dec 2. The scope choice remains open, with no substantive code movement since Nov 29.
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-134 Warn the crew before a shift handover drops their notes](https://linear.app/tidebreak-demo/issue/DIS-134/warn-the-crew-before-a-shift-handover-drops-their-notes)
 
 ## Developer messages
 
