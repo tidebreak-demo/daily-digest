@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-04  
-Generated at: 2026-12-04 06:02:28 UTC
+Generated at: 2026-12-04 14:00:51 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -19,7 +19,13 @@ Generated at: 2026-12-04 06:02:28 UTC
 
 ## Developer messages
 
-No developer messages were delivered.
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-136) - Dan requested changes on [PR #102](https://github.com/tidebreak-demo/dispatch-web/pull/102) and hasn't re-reviewed your Dec 1 answer; could you nudge Dan or ask another reviewer?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
