@@ -2,13 +2,17 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-05  
-Generated at: 2026-12-05 06:03:46 UTC
+Generated at: 2026-12-05 06:03:52 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-136) (DIS-136) - Tom's item, sitting with him for 2 working days; you're the requested reviewer on [#102](https://github.com/tidebreak-demo/dispatch-web/pull/102). In Progress since Nov 30 (~4d15h); Tom replied Dec 1 that batch validation is atomic and added a failure test, but no substantive code or re-review has followed.
 
 ## Developer messages
 
