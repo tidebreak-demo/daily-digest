@@ -1,29 +1,22 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-04  
-Generated at: 2026-12-04 14:00:51 UTC
+Date: 2026-12-05  
+Generated at: 2026-12-05 06:03:44 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-139) (DIS-139) - Urgent and unassigned; a third same-model handset failure was reported Dec 3. Todo since Nov 30 (~4 days), with no code activity or reviewable fix.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-134 Warn the crew before a shift handover drops their notes](https://linear.app/tidebreak-demo/issue/DIS-134/warn-the-crew-before-a-shift-handover-drops-their-notes)
+No lead message was delivered.
 
 ## Developer messages
 
-### Tom Lindqvist
+### Maya Ortiz
 
-🚧 **Needs your next move**
+🍏 **Cleanup**
 
-[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-136) - Dan requested changes on [PR #102](https://github.com/tidebreak-demo/dispatch-web/pull/102) and hasn't re-reviewed your Dec 1 answer; could you nudge Dan or ask another reviewer?
+[**Give each depot its own dispatch queue**](https://linear.app/tidebreak-demo/issue/DIS-140) - [the PR](https://github.com/tidebreak-demo/dispatch-api/pull/127) merged Dec 4, but the issue is still In Review. Could you move it to Done?
 
 Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
