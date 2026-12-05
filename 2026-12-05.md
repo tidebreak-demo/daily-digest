@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-05  
-Generated at: 2026-12-05 06:03:44 UTC
+Generated at: 2026-12-05 06:03:46 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -11,6 +11,16 @@ Generated at: 2026-12-05 06:03:44 UTC
 No lead message was delivered.
 
 ## Developer messages
+
+### Priya Raman
+
+🚧 **Needs your next move**
+
+[**Show upload progress for queued job photos**](https://linear.app/tidebreak-demo/issue/DIS-137) - [PR #85](https://github.com/tidebreak-demo/crew-mobile/pull/85) has no human review yet. Could you nudge Dan or request another reviewer?
+
+First heads-up: this review wait has not been raised before.
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ### Maya Ortiz
 
