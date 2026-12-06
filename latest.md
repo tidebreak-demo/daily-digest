@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-05  
-Generated at: 2026-12-05 06:03:52 UTC
+Date: 2026-12-06  
+Generated at: 2026-12-06 06:02:40 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,27 +12,20 @@ Generated at: 2026-12-05 06:03:52 UTC
 
 🚧 **Worth a look**
 
-[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-136) (DIS-136) - Tom's item, sitting with him for 2 working days; you're the requested reviewer on [#102](https://github.com/tidebreak-demo/dispatch-web/pull/102). In Progress since Nov 30 (~4d15h); Tom replied Dec 1 that batch validation is atomic and added a failure test, but no substantive code or re-review has followed.
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-138) (DIS-138) - Urgent and still unassigned; Priya reported another overnight duplicate on Dec 2, and one customer was billed twice. Todo since Nov 29 (~7 days), no code activity.
 
-## Developer messages
-
-### Priya Raman
-
-🚧 **Needs your next move**
-
-[**Show upload progress for queued job photos**](https://linear.app/tidebreak-demo/issue/DIS-137) - [PR #85](https://github.com/tidebreak-demo/crew-mobile/pull/85) has no human review yet. Could you nudge Dan or request another reviewer?
-
-First heads-up: this review wait has not been raised before.
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
-
-### Maya Ortiz
+[**Show upload progress for queued job photos**](https://linear.app/tidebreak-demo/issue/DIS-137) (DIS-137) - Priya's item, sitting with her for 2 working days; you're the requested reviewer on [#85](https://github.com/tidebreak-demo/crew-mobile/pull/85). In Progress since Dec 1 (~4.5 days), no substantive code after the Dec 1 commits, and no human review activity since the PR opened Dec 1.
 
 🍏 **Cleanup**
 
-[**Give each depot its own dispatch queue**](https://linear.app/tidebreak-demo/issue/DIS-140) - [the PR](https://github.com/tidebreak-demo/dispatch-api/pull/127) merged Dec 4, but the issue is still In Review. Could you move it to Done?
+[**Give each depot its own dispatch queue**](https://linear.app/tidebreak-demo/issue/DIS-140) (DIS-140) - In Review; PR [#127](https://github.com/tidebreak-demo/dispatch-api/pull/127) merged Dec 4 at 22:52 UTC, but the story remains open (Cleanup since Dec 4).
 
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-135 Virtualise the schedule board rows](https://linear.app/tidebreak-demo/issue/DIS-135/virtualise-the-schedule-board-rows)
+
+## Developer messages
+
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
