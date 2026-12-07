@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-06  
-Generated at: 2026-12-06 06:02:40 UTC
+Date: 2026-12-07  
+Generated at: 2026-12-07 06:02:58 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,16 +12,12 @@ Generated at: 2026-12-06 06:02:40 UTC
 
 🚧 **Worth a look**
 
-[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-138) (DIS-138) - Urgent and still unassigned; Priya reported another overnight duplicate on Dec 2, and one customer was billed twice. Todo since Nov 29 (~7 days), no code activity.
+[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-141) (DIS-141) - Urgent and unassigned; Priya reported another repeat on Dec 6, with two crews notified for one job. Todo since Dec 3 (~3 days), no code found.
 
-[**Show upload progress for queued job photos**](https://linear.app/tidebreak-demo/issue/DIS-137) (DIS-137) - Priya's item, sitting with her for 2 working days; you're the requested reviewer on [#85](https://github.com/tidebreak-demo/crew-mobile/pull/85). In Progress since Dec 1 (~4.5 days), no substantive code after the Dec 1 commits, and no human review activity since the PR opened Dec 1.
-
-🍏 **Cleanup**
-
-[**Give each depot its own dispatch queue**](https://linear.app/tidebreak-demo/issue/DIS-140) (DIS-140) - In Review; PR [#127](https://github.com/tidebreak-demo/dispatch-api/pull/127) merged Dec 4 at 22:52 UTC, but the story remains open (Cleanup since Dec 4).
+[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-139) (DIS-139) - Todo since Nov 30 (~6 days), still unassigned with no code found; urgent customer-impacting signature loss, with a third occurrence reported Dec 3.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-135 Virtualise the schedule board rows](https://linear.app/tidebreak-demo/issue/DIS-135/virtualise-the-schedule-board-rows)
+:white_check_mark: [DIS-136 Reassign a crew's day in one pass](https://linear.app/tidebreak-demo/issue/DIS-136/reassign-a-crews-day-in-one-pass)
 
 ## Developer messages
 
