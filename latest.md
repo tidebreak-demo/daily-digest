@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-08  
-Generated at: 2026-12-08 06:02:36 UTC
+Generated at: 2026-12-08 06:02:38 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -19,7 +19,17 @@ Generated at: 2026-12-08 06:02:36 UTC
 
 ## Developer messages
 
-No developer messages were delivered.
+### Priya Raman
+
+🚧 **Needs your next move**
+
+[**Compress job photos before they enter the queue**](https://linear.app/tidebreak-demo/issue/DIS-69) - Dan's [PR #92](https://github.com/tidebreak-demo/crew-mobile/pull/92) review on Dec 5 asked to keep originals until upload acknowledgment; could you address that change?
+
+[**Show upload progress for queued job photos**](https://linear.app/tidebreak-demo/issue/DIS-137) - still no review activity on [PR #85](https://github.com/tidebreak-demo/crew-mobile/pull/85) since Dec 5; could you chase Dan or ask for alternate coverage?
+
+I put these first because both PRs are waiting on a concrete next move from you.
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
