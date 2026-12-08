@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-07  
-Generated at: 2026-12-07 06:02:58 UTC
+Date: 2026-12-08  
+Generated at: 2026-12-08 06:02:36 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,12 +12,10 @@ Generated at: 2026-12-07 06:02:58 UTC
 
 🚧 **Worth a look**
 
-[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-141) (DIS-141) - Urgent and unassigned; Priya reported another repeat on Dec 6, with two crews notified for one job. Todo since Dec 3 (~3 days), no code found.
-
-[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-139) (DIS-139) - Todo since Nov 30 (~6 days), still unassigned with no code found; urgent customer-impacting signature loss, with a third occurrence reported Dec 3.
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-142) (DIS-142) - Urgent, Todo since Dec 4 (~3 days), unassigned with no code activity; Priya reported a fourth occurrence on Dec 7, with customer evidence attached to the wrong job and one case tied to a damage claim.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-136 Reassign a crew's day in one pass](https://linear.app/tidebreak-demo/issue/DIS-136/reassign-a-crews-day-in-one-pass)
+:white_check_mark: [DIS-138 Duplicate dispatches sent when a partner retries](https://linear.app/tidebreak-demo/issue/DIS-138/duplicate-dispatches-sent-when-a-partner-retries)
 
 ## Developer messages
 
