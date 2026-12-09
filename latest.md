@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-08  
-Generated at: 2026-12-08 06:02:38 UTC
+Date: 2026-12-09  
+Generated at: 2026-12-09 06:02:50 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,24 +12,14 @@ Generated at: 2026-12-08 06:02:38 UTC
 
 🚧 **Worth a look**
 
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-142) (DIS-142) - Urgent, Todo since Dec 4 (~3 days), unassigned with no code activity; Priya reported a fourth occurrence on Dec 7, with customer evidence attached to the wrong job and one case tied to a damage claim.
+[**Compress job photos before they enter the queue**](https://linear.app/tidebreak-demo/issue/DIS-69) (DIS-69) - Sitting with Priya for 2 working days; In Progress since Dec 5 (~3.6 days), and [#92](https://github.com/tidebreak-demo/crew-mobile/pull/92) has had no reply or substantive commit since your Dec 5 change request.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-138 Duplicate dispatches sent when a partner retries](https://linear.app/tidebreak-demo/issue/DIS-138/duplicate-dispatches-sent-when-a-partner-retries)
+:white_check_mark: [DIS-137 Show upload progress for queued job photos](https://linear.app/tidebreak-demo/issue/DIS-137/show-upload-progress-for-queued-job-photos)
 
 ## Developer messages
 
-### Priya Raman
-
-🚧 **Needs your next move**
-
-[**Compress job photos before they enter the queue**](https://linear.app/tidebreak-demo/issue/DIS-69) - Dan's [PR #92](https://github.com/tidebreak-demo/crew-mobile/pull/92) review on Dec 5 asked to keep originals until upload acknowledgment; could you address that change?
-
-[**Show upload progress for queued job photos**](https://linear.app/tidebreak-demo/issue/DIS-137) - still no review activity on [PR #85](https://github.com/tidebreak-demo/crew-mobile/pull/85) since Dec 5; could you chase Dan or ask for alternate coverage?
-
-I put these first because both PRs are waiting on a concrete next move from you.
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
