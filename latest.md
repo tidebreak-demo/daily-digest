@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-10  
-Generated at: 2026-12-10 06:03:09 UTC
+Generated at: 2026-12-10 14:02:37 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -23,7 +23,13 @@ Generated at: 2026-12-10 06:03:09 UTC
 
 ## Developer messages
 
-No developer messages were delivered.
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) - the customer commitment is due today, but there is no reviewable delivery path. Could you add the delivery path or identify a handoff?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
