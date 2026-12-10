@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-09  
-Generated at: 2026-12-09 06:02:50 UTC
+Date: 2026-12-10  
+Generated at: 2026-12-10 06:03:09 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,10 +12,14 @@ Generated at: 2026-12-09 06:02:50 UTC
 
 🚧 **Worth a look**
 
-[**Compress job photos before they enter the queue**](https://linear.app/tidebreak-demo/issue/DIS-69) (DIS-69) - Sitting with Priya for 2 working days; In Progress since Dec 5 (~3.6 days), and [#92](https://github.com/tidebreak-demo/crew-mobile/pull/92) has had no reply or substantive commit since your Dec 5 change request.
+[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-144) (DIS-144) - Urgent, Todo since Dec 6 (~3 days 15 hours), still unassigned; Priya reported a third occurrence on Dec 9 across another account. Bounded checks found no linked code (search incomplete).
+
+[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) (DIS-143) - In Progress since Dec 3 (~6 days 15 hours), no reviewable code path found in the checks (search incomplete); Urgent and due today, Dec 10.
+
+[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-141) (DIS-141) - Urgent, Todo since Dec 3 (~6 days 15 hours), still unassigned with no linked code found in bounded checks; Priya reported another incident on Dec 6, with two crews at one job.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-137 Show upload progress for queued job photos](https://linear.app/tidebreak-demo/issue/DIS-137/show-upload-progress-for-queued-job-photos)
+:white_check_mark: [DIS-139 Signature capture returns a blank image on older handsets](https://linear.app/tidebreak-demo/issue/DIS-139/signature-capture-returns-a-blank-image-on-older-handsets)
 
 ## Developer messages
 
