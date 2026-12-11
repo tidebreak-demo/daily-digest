@@ -2,13 +2,22 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-11  
-Generated at: 2026-12-11 06:02:39 UTC
+Generated at: 2026-12-11 06:02:45 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-145) (DIS-145) - Todo since Dec 7 (~4 days), still unassigned with no code activity; Priya reported a third occurrence on the same handset model on Dec 10.
+
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-142) (DIS-142) - ~7 days, still no movement: Todo since Dec 4, unassigned with no code activity; Priya reported a fourth occurrence Dec 7, including one tied to a damage claim.
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-140 Give each depot its own dispatch queue](https://linear.app/tidebreak-demo/issue/DIS-140/give-each-depot-its-own-dispatch-queue)
 
 ## Developer messages
 
