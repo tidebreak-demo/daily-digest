@@ -1,33 +1,22 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-10  
-Generated at: 2026-12-10 14:02:37 UTC
+Date: 2026-12-11  
+Generated at: 2026-12-11 06:02:39 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-144) (DIS-144) - Urgent, Todo since Dec 6 (~3 days 15 hours), still unassigned; Priya reported a third occurrence on Dec 9 across another account. Bounded checks found no linked code (search incomplete).
-
-[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) (DIS-143) - In Progress since Dec 3 (~6 days 15 hours), no reviewable code path found in the checks (search incomplete); Urgent and due today, Dec 10.
-
-[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-141) (DIS-141) - Urgent, Todo since Dec 3 (~6 days 15 hours), still unassigned with no linked code found in bounded checks; Priya reported another incident on Dec 6, with two crews at one job.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-139 Signature capture returns a blank image on older handsets](https://linear.app/tidebreak-demo/issue/DIS-139/signature-capture-returns-a-blank-image-on-older-handsets)
+No lead message was delivered.
 
 ## Developer messages
 
-### Tom Lindqvist
+### Priya Raman
 
 🚧 **Needs your next move**
 
-[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) - the customer commitment is due today, but there is no reviewable delivery path. Could you add the delivery path or identify a handoff?
+[**Compress job photos before they enter the queue**](https://linear.app/tidebreak-demo/issue/DIS-69) - Dan's Dec 5 request to keep the original photo until upload acknowledgement is still unanswered since Dec 8; could you address it or leave your plan on [PR #92](https://github.com/tidebreak-demo/crew-mobile/pull/92)?
 
 Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
