@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-11  
-Generated at: 2026-12-11 06:02:45 UTC
+Date: 2026-12-12  
+Generated at: 2026-12-12 06:03:22 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,22 +12,14 @@ Generated at: 2026-12-11 06:02:45 UTC
 
 🚧 **Worth a look**
 
-[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-145) (DIS-145) - Todo since Dec 7 (~4 days), still unassigned with no code activity; Priya reported a third occurrence on the same handset model on Dec 10.
-
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-142) (DIS-142) - ~7 days, still no movement: Todo since Dec 4, unassigned with no code activity; Priya reported a fourth occurrence Dec 7, including one tied to a damage claim.
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-146) (DIS-146) - Urgent, Todo since Dec 8 (~3d 15h), unassigned with no reviewable fix path; another overnight duplicate was reported Dec 11, and one customer has already been billed twice.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-140 Give each depot its own dispatch queue](https://linear.app/tidebreak-demo/issue/DIS-140/give-each-depot-its-own-dispatch-queue)
+:white_check_mark: [DIS-69 Compress job photos before they enter the queue](https://linear.app/tidebreak-demo/issue/DIS-69/compress-job-photos-before-they-enter-the-queue)
 
 ## Developer messages
 
-### Priya Raman
-
-🚧 **Needs your next move**
-
-[**Compress job photos before they enter the queue**](https://linear.app/tidebreak-demo/issue/DIS-69) - Dan's Dec 5 request to keep the original photo until upload acknowledgement is still unanswered since Dec 8; could you address it or leave your plan on [PR #92](https://github.com/tidebreak-demo/crew-mobile/pull/92)?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
