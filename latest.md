@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-12  
-Generated at: 2026-12-12 14:03:52 UTC
+Date: 2026-12-13  
+Generated at: 2026-12-13 06:02:14 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,20 +12,16 @@ Generated at: 2026-12-12 14:03:52 UTC
 
 🚧 **Worth a look**
 
-[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-146) (DIS-146) - Urgent, Todo since Dec 8 (~3d 15h), unassigned with no reviewable fix path; another overnight duplicate was reported Dec 11, and one customer has already been billed twice.
+[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-147) (DIS-147) - Urgent customer-impacting defect, Todo since Dec 9 (~4 days), still unassigned with no code activity; Priya reported two more cases Dec 12.
+
+[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-144) (DIS-144) - ~7 days, still unassigned: Todo since Dec 6, no code activity; Priya reported another account's payroll-impacting case Dec 9.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-69 Compress job photos before they enter the queue](https://linear.app/tidebreak-demo/issue/DIS-69/compress-job-photos-before-they-enter-the-queue)
+:white_check_mark: [DIS-141 Reassigned jobs keep notifying the original crew](https://linear.app/tidebreak-demo/issue/DIS-141/reassigned-jobs-keep-notifying-the-original-crew)
 
 ## Developer messages
 
-### Tom Lindqvist
-
-🚧 **Needs your next move**
-
-[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) - the Dec 10 commitment has passed with no reviewable code path. Could you share a delivery path or reset the commitment?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
