@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-13  
-Generated at: 2026-12-13 06:02:14 UTC
+Date: 2026-12-14  
+Generated at: 2026-12-14 06:02:38 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,12 +12,10 @@ Generated at: 2026-12-13 06:02:14 UTC
 
 🚧 **Worth a look**
 
-[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-147) (DIS-147) - Urgent customer-impacting defect, Todo since Dec 9 (~4 days), still unassigned with no code activity; Priya reported two more cases Dec 12.
-
-[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-144) (DIS-144) - ~7 days, still unassigned: Todo since Dec 6, no code activity; Priya reported another account's payroll-impacting case Dec 9.
+[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-145) (DIS-145) - ~7 days, still no movement: Todo since Dec 7, Urgent and unassigned with no code activity; Priya reported a third occurrence on the same handset model Dec 10. No owner is listed to ask.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-141 Reassigned jobs keep notifying the original crew](https://linear.app/tidebreak-demo/issue/DIS-141/reassigned-jobs-keep-notifying-the-original-crew)
+:white_check_mark: [DIS-142 Photos land on the wrong job after a queue flush](https://linear.app/tidebreak-demo/issue/DIS-142/photos-land-on-the-wrong-job-after-a-queue-flush)
 
 ## Developer messages
 
