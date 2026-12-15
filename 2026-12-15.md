@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-15  
-Generated at: 2026-12-15 06:02:38 UTC
+Generated at: 2026-12-15 14:00:55 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -21,6 +21,14 @@ Generated at: 2026-12-15 06:02:38 UTC
 :white_check_mark: [DIS-144 Clock-out records the wrong site after a mid-shift reconnect](https://linear.app/tidebreak-demo/issue/DIS-144/clock-out-records-the-wrong-site-after-a-mid-shift-reconnect)
 
 ## Developer messages
+
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) - still no delivery path since Dec 12; could you add a concrete plan or update the issue if scope changed?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ### Maya Ortiz
 
