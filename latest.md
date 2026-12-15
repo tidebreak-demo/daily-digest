@@ -2,13 +2,23 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-15  
-Generated at: 2026-12-15 06:02:27 UTC
+Generated at: 2026-12-15 06:02:38 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-146) (DIS-146) - Todo since Dec 8 (~6.6 days), still unassigned with no linked or correlated code; one customer was billed twice and another duplicate was reported Dec 11. No owner is listed to ask.
+
+[**Customer-visible arrival window on the job page**](https://linear.app/tidebreak-demo/issue/DIS-143) (DIS-143) - Asked Tom ~4 days ago; no reply recorded. In Progress since Dec 3 (~11.6 days), Urgent, past its Dec 10 due date with no linked or confidently correlated code.  
+:white_check_mark: Follow-up sent
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-144 Clock-out records the wrong site after a mid-shift reconnect](https://linear.app/tidebreak-demo/issue/DIS-144/clock-out-records-the-wrong-site-after-a-mid-shift-reconnect)
 
 ## Developer messages
 
