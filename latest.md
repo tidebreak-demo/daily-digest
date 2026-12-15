@@ -1,25 +1,26 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-14  
-Generated at: 2026-12-14 06:02:38 UTC
+Date: 2026-12-15  
+Generated at: 2026-12-15 06:02:27 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-145) (DIS-145) - ~7 days, still no movement: Todo since Dec 7, Urgent and unassigned with no code activity; Priya reported a third occurrence on the same handset model Dec 10. No owner is listed to ask.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-142 Photos land on the wrong job after a queue flush](https://linear.app/tidebreak-demo/issue/DIS-142/photos-land-on-the-wrong-job-after-a-queue-flush)
+No lead message was delivered.
 
 ## Developer messages
 
-No developer messages were delivered.
+### Maya Ortiz
+
+🍏 **Cleanup**
+
+[**Let dispatchers filter the board by certification**](https://linear.app/tidebreak-demo/issue/DIS-149) - [PR #143](https://github.com/tidebreak-demo/dispatch-api/pull/143) merged Dec 14, but the issue is still In Review. Could you move it to Done?
+
+You're seeing this first because the PR has merged and only the issue state remains.
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
