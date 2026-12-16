@@ -2,13 +2,24 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-16  
-Generated at: 2026-12-16 06:02:47 UTC
+Generated at: 2026-12-16 06:02:57 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-147) (DIS-147) - Todo since Dec 9 (~6d 15h), still unassigned; Priya reported two more cases from the same depot Dec 12, with three sites already affected this week and no linked or confidently correlated code found.
+
+🍏 **Cleanup**
+
+[**Let dispatchers filter the board by certification**](https://linear.app/tidebreak-demo/issue/DIS-149) (DIS-149) - Maya's, sitting with her for 1 working day: the PR [#143](https://github.com/tidebreak-demo/dispatch-api/pull/143) merged Dec 14, but Linear still shows In Review on Dec 16.
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-143 Customer-visible arrival window on the job page](https://linear.app/tidebreak-demo/issue/DIS-143/customer-visible-arrival-window-on-the-job-page)
 
 ## Developer messages
 
