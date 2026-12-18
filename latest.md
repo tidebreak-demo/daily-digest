@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-17  
-Generated at: 2026-12-17 06:02:44 UTC
+Date: 2026-12-18  
+Generated at: 2026-12-18 06:08:05 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,10 +12,10 @@ Generated at: 2026-12-17 06:02:44 UTC
 
 🚧 **Worth a look**
 
-[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-148) (DIS-148) - Sitting with Priya for 1 working day; In Progress since Dec 13 (~4d). Priya replied Dec 13 that batch validation is atomic and asked if it was good to go; you're the requested reviewer on [#118](https://github.com/tidebreak-demo/dispatch-web/pull/118), which remains open with no substantive commits or re-review since.
+[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) (DIS-150) - Sitting with Tom for 1 working day; Urgent, due Dec 18, In Progress since Dec 11 (~6 days), with no linked or confidently correlated reviewable code path; delivery to Harbour Facilities is committed for the end of the sprint.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-145 Signature capture returns a blank image on older handsets](https://linear.app/tidebreak-demo/issue/DIS-145/signature-capture-returns-a-blank-image-on-older-handsets)
+:white_check_mark: [DIS-146 Duplicate dispatches sent when a partner retries](https://linear.app/tidebreak-demo/issue/DIS-146/duplicate-dispatches-sent-when-a-partner-retries)
 
 ## Developer messages
 
