@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-18  
-Generated at: 2026-12-18 06:08:05 UTC
+Generated at: 2026-12-18 14:05:02 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -19,7 +19,15 @@ Generated at: 2026-12-18 06:08:05 UTC
 
 ## Developer messages
 
-No developer messages were delivered.
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) - it's due today, but there is no reviewable code path. Could you share the delivery path, or update the issue if the plan has changed?
+
+You're seeing this first because the deliverable is due today and has no reviewable code path.
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
