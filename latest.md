@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-19  
-Generated at: 2026-12-19 06:03:31 UTC
+Generated at: 2026-12-19 06:03:32 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -11,6 +11,14 @@ Generated at: 2026-12-19 06:03:31 UTC
 No lead message was delivered.
 
 ## Developer messages
+
+### Priya Raman
+
+🚧 **Needs your next move**
+
+[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-148) - still no re-review since I raised this Dec 16; [PR #118](https://github.com/tidebreak-demo/dispatch-web/pull/118) has had none since your Dec 13 response. Could you nudge Dan or request another reviewer?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ### Maya Ortiz
 
