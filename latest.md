@@ -1,31 +1,22 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-18  
-Generated at: 2026-12-18 14:05:02 UTC
+Date: 2026-12-19  
+Generated at: 2026-12-19 06:03:31 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) (DIS-150) - Sitting with Tom for 1 working day; Urgent, due Dec 18, In Progress since Dec 11 (~6 days), with no linked or confidently correlated reviewable code path; delivery to Harbour Facilities is committed for the end of the sprint.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-146 Duplicate dispatches sent when a partner retries](https://linear.app/tidebreak-demo/issue/DIS-146/duplicate-dispatches-sent-when-a-partner-retries)
+No lead message was delivered.
 
 ## Developer messages
 
-### Tom Lindqvist
+### Maya Ortiz
 
 🚧 **Needs your next move**
 
-[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) - it's due today, but there is no reviewable code path. Could you share the delivery path, or update the issue if the plan has changed?
-
-You're seeing this first because the deliverable is due today and has no reviewable code path.
+[**Let dispatchers filter the board by certification**](https://linear.app/tidebreak-demo/issue/DIS-149) - still no reviewable PR since I raised this on Dec 15. Could you share the reviewable work or move it out of In Review if it is not ready?
 
 Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
