@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-19  
-Generated at: 2026-12-19 06:03:43 UTC
+Date: 2026-12-20  
+Generated at: 2026-12-20 06:03:50 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,32 +12,14 @@ Generated at: 2026-12-19 06:03:43 UTC
 
 🚧 **Worth a look**
 
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-152) (DIS-152) - Urgent, Todo since Dec 15 (~4 days), still unassigned with no code activity; Priya reported a fourth customer case on Dec 18, including one tied to a damage claim.
-
-[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-151) (DIS-151) - Urgent, Todo since Dec 14 (~5 days), still unassigned with no code activity; a third incident on the same handset model was reported Dec 17.
-
-[**Let dispatchers filter the board by certification**](https://linear.app/tidebreak-demo/issue/DIS-149) (DIS-149) - Sitting with Maya for 4 working days; In Review since Dec 9 (~10 days), with no reviewable code path or identified reviewer.
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-153) (DIS-153) - Urgent customer bug, Todo since Dec 16 (~4 days), still unassigned with no confidently matched fix; Priya reported another duplicate on Dec 19 and finance has noticed. Dispatch-api [#153](https://github.com/tidebreak-demo/dispatch-api/pull/153) covers mobile assignment idempotency, not this partner-retry defect.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-147 Crews see yesterday's job list after crossing a timezone](https://linear.app/tidebreak-demo/issue/DIS-147/crews-see-yesterdays-job-list-after-crossing-a-timezone)
+:white_check_mark: [DIS-148 Reassign a crew's day in one pass](https://linear.app/tidebreak-demo/issue/DIS-148/reassign-a-crews-day-in-one-pass)
 
 ## Developer messages
 
-### Priya Raman
-
-🚧 **Needs your next move**
-
-[**Reassign a crew's day in one pass**](https://linear.app/tidebreak-demo/issue/DIS-148) - still no re-review since I raised this Dec 16; [PR #118](https://github.com/tidebreak-demo/dispatch-web/pull/118) has had none since your Dec 13 response. Could you nudge Dan or request another reviewer?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
-
-### Maya Ortiz
-
-🚧 **Needs your next move**
-
-[**Let dispatchers filter the board by certification**](https://linear.app/tidebreak-demo/issue/DIS-149) - still no reviewable PR since I raised this on Dec 15. Could you share the reviewable work or move it out of In Review if it is not ready?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
