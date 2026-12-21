@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-20  
-Generated at: 2026-12-20 06:03:50 UTC
+Date: 2026-12-21  
+Generated at: 2026-12-21 06:02:41 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,10 +12,10 @@ Generated at: 2026-12-20 06:03:50 UTC
 
 🚧 **Worth a look**
 
-[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-153) (DIS-153) - Urgent customer bug, Todo since Dec 16 (~4 days), still unassigned with no confidently matched fix; Priya reported another duplicate on Dec 19 and finance has noticed. Dispatch-api [#153](https://github.com/tidebreak-demo/dispatch-api/pull/153) covers mobile assignment idempotency, not this partner-retry defect.
+[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-154) (DIS-154) - Urgent customer-facing defect, Todo since Dec 17 (~4 days), unassigned with no code activity; three sites are affected, with two more incidents reported Dec 20.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-148 Reassign a crew's day in one pass](https://linear.app/tidebreak-demo/issue/DIS-148/reassign-a-crews-day-in-one-pass)
+:white_check_mark: [DIS-149 Let dispatchers filter the board by certification](https://linear.app/tidebreak-demo/issue/DIS-149/let-dispatchers-filter-the-board-by-certification)
 
 ## Developer messages
 
