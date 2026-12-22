@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-21  
-Generated at: 2026-12-21 14:01:00 UTC
+Date: 2026-12-22  
+Generated at: 2026-12-22 10:37:06 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,20 +12,14 @@ Generated at: 2026-12-21 14:01:00 UTC
 
 🚧 **Worth a look**
 
-[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-154) (DIS-154) - Urgent customer-facing defect, Todo since Dec 17 (~4 days), unassigned with no code activity; three sites are affected, with two more incidents reported Dec 20.
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-152) (DIS-152) - ~7d in Todo since Dec 15, still unassigned with no code activity; a fourth occurrence was reported Dec 18, including a photo attached to a damage claim.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-149 Let dispatchers filter the board by certification](https://linear.app/tidebreak-demo/issue/DIS-149/let-dispatchers-filter-the-board-by-certification)
+:white_check_mark: [DIS-151 Signature capture returns a blank image on older handsets](https://linear.app/tidebreak-demo/issue/DIS-151/signature-capture-returns-a-blank-image-on-older-handsets)
 
 ## Developer messages
 
-### Tom Lindqvist
-
-🚧 **Needs your next move**
-
-[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) - still no visible implementation path since Dec 18. Could you add the code path or update the delivery plan with Harbour Facilities?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
