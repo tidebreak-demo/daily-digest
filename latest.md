@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-22  
-Generated at: 2026-12-22 10:37:06 UTC
+Date: 2026-12-23  
+Generated at: 2026-12-23 06:02:42 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,9 +12,13 @@ Generated at: 2026-12-22 10:37:06 UTC
 
 🚧 **Worth a look**
 
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-152) (DIS-152) - ~7d in Todo since Dec 15, still unassigned with no code activity; a fourth occurrence was reported Dec 18, including a photo attached to a damage claim.
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-153) (DIS-153) - Todo since Dec 16 (~7 days), still unassigned with no code activity; the issue reports duplicate jobs and a customer billed twice, with another duplicate reported Dec 19.
+
+[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) (DIS-150) - You asked Tom Dec 18, still no reply; In Progress since Dec 11 (~12 days), no code activity, and the Dec 18 customer deadline is ~5 days overdue.  
+:white_check_mark: Follow-up sent
 
 :rocket: **What's done since last digest**  
+:white_check_mark: [DIS-152 Photos land on the wrong job after a queue flush](https://linear.app/tidebreak-demo/issue/DIS-152/photos-land-on-the-wrong-job-after-a-queue-flush)  
 :white_check_mark: [DIS-151 Signature capture returns a blank image on older handsets](https://linear.app/tidebreak-demo/issue/DIS-151/signature-capture-returns-a-blank-image-on-older-handsets)
 
 ## Developer messages
