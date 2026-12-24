@@ -2,13 +2,22 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-24  
-Generated at: 2026-12-24 06:03:01 UTC
+Generated at: 2026-12-24 06:03:09 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-157) (DIS-157) - Todo and unassigned; a fourth incident was reported Dec 23, including a photo attached to a damage claim.
+
+[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-154) (DIS-154) - Urgent and still unassigned; two more reports from the same depot were noted Dec 20. It remains unchanged 3d after it was last surfaced.
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-150 Depot handover report for the morning briefing](https://linear.app/tidebreak-demo/issue/DIS-150/depot-handover-report-for-the-morning-briefing)
 
 ## Developer messages
 
