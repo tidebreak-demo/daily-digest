@@ -1,29 +1,32 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-23  
-Generated at: 2026-12-23 06:02:42 UTC
+Date: 2026-12-24  
+Generated at: 2026-12-24 06:03:01 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-153) (DIS-153) - Todo since Dec 16 (~7 days), still unassigned with no code activity; the issue reports duplicate jobs and a customer billed twice, with another duplicate reported Dec 19.
-
-[**Depot handover report for the morning briefing**](https://linear.app/tidebreak-demo/issue/DIS-150) (DIS-150) - You asked Tom Dec 18, still no reply; In Progress since Dec 11 (~12 days), no code activity, and the Dec 18 customer deadline is ~5 days overdue.  
-:white_check_mark: Follow-up sent
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-152 Photos land on the wrong job after a queue flush](https://linear.app/tidebreak-demo/issue/DIS-152/photos-land-on-the-wrong-job-after-a-queue-flush)  
-:white_check_mark: [DIS-151 Signature capture returns a blank image on older handsets](https://linear.app/tidebreak-demo/issue/DIS-151/signature-capture-returns-a-blank-image-on-older-handsets)
+No lead message was delivered.
 
 ## Developer messages
 
-No developer messages were delivered.
+### Maya Ortiz
+
+🍏 **Cleanup**
+
+[**Warn before dispatching to a site with no access notes**](https://linear.app/tidebreak-demo/issue/DIS-156) - the issue is still In Review, though [PR #157](https://github.com/tidebreak-demo/dispatch-api/pull/157) merged Dec 23. Could you move the issue to Done?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
+
+### Priya Raman
+
+🚧 **Needs your next move**
+
+[**Typeahead for site search on the board header**](https://linear.app/tidebreak-demo/issue/DIS-155) - [PR #123](https://github.com/tidebreak-demo/dispatch-web/pull/123) has had no reviewer follow-up since your Dec 21 answer. Could you nudge Dan or request another reviewer?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
