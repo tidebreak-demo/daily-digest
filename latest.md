@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-25  
-Generated at: 2026-12-25 06:03:05 UTC
+Generated at: 2026-12-25 14:00:20 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -23,7 +23,13 @@ Generated at: 2026-12-25 06:03:05 UTC
 
 ## Developer messages
 
-No developer messages were delivered.
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Crew availability export for payroll**](https://linear.app/tidebreak-demo/issue/DIS-158) - it's due Dec 26, and no matching code path has surfaced. Could you confirm the delivery plan today and flag any blocker?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
