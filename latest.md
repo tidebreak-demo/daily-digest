@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-24  
-Generated at: 2026-12-24 06:03:09 UTC
+Date: 2026-12-25  
+Generated at: 2026-12-25 06:03:05 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,30 +12,18 @@ Generated at: 2026-12-24 06:03:09 UTC
 
 🚧 **Worth a look**
 
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-157) (DIS-157) - Todo and unassigned; a fourth incident was reported Dec 23, including a photo attached to a damage claim.
-
-[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-154) (DIS-154) - Urgent and still unassigned; two more reports from the same depot were noted Dec 20. It remains unchanged 3d after it was last surfaced.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-150 Depot handover report for the morning briefing](https://linear.app/tidebreak-demo/issue/DIS-150/depot-handover-report-for-the-morning-briefing)
-
-## Developer messages
-
-### Maya Ortiz
+[**Typeahead for site search on the board header**](https://linear.app/tidebreak-demo/issue/DIS-155) (DIS-155) - Sitting with Priya for 1 working day; you're the requested reviewer. In Review (~2.5 days; In Progress since Dec 21); Priya answered your API-load question on Dec 22, with no human review since and no substantive code activity since Dec 21.
 
 🍏 **Cleanup**
 
-[**Warn before dispatching to a site with no access notes**](https://linear.app/tidebreak-demo/issue/DIS-156) - the issue is still In Review, though [PR #157](https://github.com/tidebreak-demo/dispatch-api/pull/157) merged Dec 23. Could you move the issue to Done?
+[**Warn before dispatching to a site with no access notes**](https://linear.app/tidebreak-demo/issue/DIS-156) (DIS-156) - Cleanup since Dec 23 (~2 days): [#157](https://github.com/tidebreak-demo/dispatch-api/pull/157) merged Dec 23, but the story remains open in In Review.
 
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-153 Duplicate dispatches sent when a partner retries](https://linear.app/tidebreak-demo/issue/DIS-153/duplicate-dispatches-sent-when-a-partner-retries)
 
-### Priya Raman
+## Developer messages
 
-🚧 **Needs your next move**
-
-[**Typeahead for site search on the board header**](https://linear.app/tidebreak-demo/issue/DIS-155) - [PR #123](https://github.com/tidebreak-demo/dispatch-web/pull/123) has had no reviewer follow-up since your Dec 21 answer. Could you nudge Dan or request another reviewer?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
