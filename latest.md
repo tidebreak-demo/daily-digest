@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-25  
-Generated at: 2026-12-25 14:00:20 UTC
+Date: 2026-12-26  
+Generated at: 2026-12-26 06:02:22 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,24 +12,14 @@ Generated at: 2026-12-25 14:00:20 UTC
 
 🚧 **Worth a look**
 
-[**Typeahead for site search on the board header**](https://linear.app/tidebreak-demo/issue/DIS-155) (DIS-155) - Sitting with Priya for 1 working day; you're the requested reviewer. In Review (~2.5 days; In Progress since Dec 21); Priya answered your API-load question on Dec 22, with no human review since and no substantive code activity since Dec 21.
-
-🍏 **Cleanup**
-
-[**Warn before dispatching to a site with no access notes**](https://linear.app/tidebreak-demo/issue/DIS-156) (DIS-156) - Cleanup since Dec 23 (~2 days): [#157](https://github.com/tidebreak-demo/dispatch-api/pull/157) merged Dec 23, but the story remains open in In Review.
+[**Crew availability export for payroll**](https://linear.app/tidebreak-demo/issue/DIS-158) (DIS-158) - Sitting with Tom for 1 working day; In Progress since Dec 24 (~2 days), Urgent and due Dec 26, with no linked or confidently matched PR.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-153 Duplicate dispatches sent when a partner retries](https://linear.app/tidebreak-demo/issue/DIS-153/duplicate-dispatches-sent-when-a-partner-retries)
+:white_check_mark: [DIS-154 Crews see yesterday's job list after crossing a timezone](https://linear.app/tidebreak-demo/issue/DIS-154/crews-see-yesterdays-job-list-after-crossing-a-timezone)
 
 ## Developer messages
 
-### Tom Lindqvist
-
-🚧 **Needs your next move**
-
-[**Crew availability export for payroll**](https://linear.app/tidebreak-demo/issue/DIS-158) - it's due Dec 26, and no matching code path has surfaced. Could you confirm the delivery plan today and flag any blocker?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
