@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-27  
-Generated at: 2026-12-27 06:03:46 UTC
+Generated at: 2026-12-27 14:02:40 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -23,6 +23,14 @@ Generated at: 2026-12-27 06:03:46 UTC
 :white_check_mark: [DIS-154 Crews see yesterday's job list after crossing a timezone](https://linear.app/tidebreak-demo/issue/DIS-154/crews-see-yesterdays-job-list-after-crossing-a-timezone)
 
 ## Developer messages
+
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Urgent payroll export is overdue without code movement**](https://linear.app/tidebreak-demo/issue/DIS-158) - the Northgate export passed its Dec 26 due date with no code activity. Could you confirm the delivery path with payroll and update the issue?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ### Maya Ortiz
 
