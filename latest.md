@@ -2,13 +2,25 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-27  
-Generated at: 2026-12-27 06:03:38 UTC
+Generated at: 2026-12-27 06:03:46 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-No lead message was delivered.
+### Squad lead
+
+🚧 **Worth a look**
+
+[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-160) (DIS-160) - Urgent, unassigned in Todo since Dec 23 (~4 days); a third report came from a different account on Dec 26, with no confidently matched fix.
+
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-157) (DIS-157) - You parked this ~3 days ago; still unassigned in Todo since Dec 20 (~7 days), with customer evidence reaching the wrong job and no confidently matched fix.
+
+[**Choose the photo-retention policy before implementation proceeds**](https://linear.app/tidebreak-demo/issue/DIS-159) (DIS-159) - In Progress since Dec 25 (~1.6 days); [#163](https://github.com/tidebreak-demo/dispatch-api/pull/163) has two substantive commits from Dec 25, but the retention window is still unchosen.
+
+:rocket: **What's done since last digest**  
+:white_check_mark: [DIS-155 Typeahead for site search on the board header](https://linear.app/tidebreak-demo/issue/DIS-155/typeahead-for-site-search-on-the-board-header)  
+:white_check_mark: [DIS-154 Crews see yesterday's job list after crossing a timezone](https://linear.app/tidebreak-demo/issue/DIS-154/crews-see-yesterdays-job-list-after-crossing-a-timezone)
 
 ## Developer messages
 
