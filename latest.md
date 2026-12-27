@@ -1,25 +1,24 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-26  
-Generated at: 2026-12-26 06:02:22 UTC
+Date: 2026-12-27  
+Generated at: 2026-12-27 06:03:38 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
 ## Lead message
 
-### Squad lead
-
-🚧 **Worth a look**
-
-[**Crew availability export for payroll**](https://linear.app/tidebreak-demo/issue/DIS-158) (DIS-158) - Sitting with Tom for 1 working day; In Progress since Dec 24 (~2 days), Urgent and due Dec 26, with no linked or confidently matched PR.
-
-:rocket: **What's done since last digest**  
-:white_check_mark: [DIS-154 Crews see yesterday's job list after crossing a timezone](https://linear.app/tidebreak-demo/issue/DIS-154/crews-see-yesterdays-job-list-after-crossing-a-timezone)
+No lead message was delivered.
 
 ## Developer messages
 
-No developer messages were delivered.
+### Maya Ortiz
+
+🚧 **Needs your next move**
+
+[**Warn before dispatching to a site with no access notes**](https://linear.app/tidebreak-demo/issue/DIS-156) - still no reviewable PR linked since Dec 24; could you attach the work for review or correct the status?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
