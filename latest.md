@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-27  
-Generated at: 2026-12-27 14:02:40 UTC
+Date: 2026-12-28  
+Generated at: 2026-12-28 06:02:45 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,33 +12,15 @@ Generated at: 2026-12-27 14:02:40 UTC
 
 🚧 **Worth a look**
 
-[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-160) (DIS-160) - Urgent, unassigned in Todo since Dec 23 (~4 days); a third report came from a different account on Dec 26, with no confidently matched fix.
-
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-157) (DIS-157) - You parked this ~3 days ago; still unassigned in Todo since Dec 20 (~7 days), with customer evidence reaching the wrong job and no confidently matched fix.
-
-[**Choose the photo-retention policy before implementation proceeds**](https://linear.app/tidebreak-demo/issue/DIS-159) (DIS-159) - In Progress since Dec 25 (~1.6 days); [#163](https://github.com/tidebreak-demo/dispatch-api/pull/163) has two substantive commits from Dec 25, but the retention window is still unchosen.
+[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-161) (DIS-161) - Urgent and unassigned in Todo since Dec 24 (~4 days); the Dec 27 report says two crews appeared for one job again, with no confidently matched code or PR.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-155 Typeahead for site search on the board header](https://linear.app/tidebreak-demo/issue/DIS-155/typeahead-for-site-search-on-the-board-header)  
-:white_check_mark: [DIS-154 Crews see yesterday's job list after crossing a timezone](https://linear.app/tidebreak-demo/issue/DIS-154/crews-see-yesterdays-job-list-after-crossing-a-timezone)
+:white_check_mark: [DIS-156 Warn before dispatching to a site with no access notes](https://linear.app/tidebreak-demo/issue/DIS-156/warn-before-dispatching-to-a-site-with-no-access-notes)  
+:white_check_mark: [DIS-155 Typeahead for site search on the board header](https://linear.app/tidebreak-demo/issue/DIS-155/typeahead-for-site-search-on-the-board-header)
 
 ## Developer messages
 
-### Tom Lindqvist
-
-🚧 **Needs your next move**
-
-[**Urgent payroll export is overdue without code movement**](https://linear.app/tidebreak-demo/issue/DIS-158) - the Northgate export passed its Dec 26 due date with no code activity. Could you confirm the delivery path with payroll and update the issue?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
-
-### Maya Ortiz
-
-🚧 **Needs your next move**
-
-[**Warn before dispatching to a site with no access notes**](https://linear.app/tidebreak-demo/issue/DIS-156) - still no reviewable PR linked since Dec 24; could you attach the work for review or correct the status?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
