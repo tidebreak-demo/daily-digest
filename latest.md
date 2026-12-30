@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-29  
-Generated at: 2026-12-29 06:03:24 UTC
+Date: 2026-12-30  
+Generated at: 2026-12-30 06:02:42 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,13 +12,14 @@ Generated at: 2026-12-29 06:03:24 UTC
 
 🚧 **Worth a look**
 
-[**Crew availability export for payroll**](https://linear.app/tidebreak-demo/issue/DIS-158) (DIS-158) - Sitting with Tom for 4 working days; Urgent, In Progress since Dec 24 (~4.5 days), due Dec 26 (~3 days past due), and no reviewable delivery path found.
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-163) (DIS-163) - Urgent, unassigned in Todo since Dec 26 (~4 days); two customers received wrong-job evidence, with no confidently matched PR or established code activity.
 
-[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-162) (DIS-162) - Urgent and unassigned in Todo since Dec 25 (~4 days); two more complaints were reported Dec 28, with no current fix found.
+[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-160) (DIS-160) - Still unassigned in Todo since Dec 23 (~6 days); crews are being paid against the wrong site, and no confidently matched PR or code activity is established.
+
+[**Photo-retention policy is unresolved; implementation has stopped**](https://linear.app/tidebreak-demo/issue/DIS-159) (DIS-159) - In Progress since Dec 26 (~3 days), with no substantive code activity since Tom's Dec 25 commits on [#163](https://github.com/tidebreak-demo/dispatch-api/pull/163); the 12-month/two-year standard conflicts with Harbour's seven-year contract, leaving the retention policy unchosen.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-157 Photos land on the wrong job after a queue flush](https://linear.app/tidebreak-demo/issue/DIS-157/photos-land-on-the-wrong-job-after-a-queue-flush)  
-:white_check_mark: [DIS-156 Warn before dispatching to a site with no access notes](https://linear.app/tidebreak-demo/issue/DIS-156/warn-before-dispatching-to-a-site-with-no-access-notes)
+:white_check_mark: [DIS-158 Crew availability export for payroll](https://linear.app/tidebreak-demo/issue/DIS-158/crew-availability-export-for-payroll)
 
 ## Developer messages
 
