@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-30  
-Generated at: 2026-12-30 06:02:42 UTC
+Date: 2026-12-31  
+Generated at: 2026-12-31 06:03:15 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,14 +12,12 @@ Generated at: 2026-12-30 06:02:42 UTC
 
 🚧 **Worth a look**
 
-[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-163) (DIS-163) - Urgent, unassigned in Todo since Dec 26 (~4 days); two customers received wrong-job evidence, with no confidently matched PR or established code activity.
+[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-164) (DIS-164) - Urgent and still unassigned in Todo since Dec 27 (~3.5 days); a third same-model handset case was reported Dec 30, with no linked PR or confidently matched code found.
 
-[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-160) (DIS-160) - Still unassigned in Todo since Dec 23 (~6 days); crews are being paid against the wrong site, and no confidently matched PR or code activity is established.
-
-[**Photo-retention policy is unresolved; implementation has stopped**](https://linear.app/tidebreak-demo/issue/DIS-159) (DIS-159) - In Progress since Dec 26 (~3 days), with no substantive code activity since Tom's Dec 25 commits on [#163](https://github.com/tidebreak-demo/dispatch-api/pull/163); the 12-month/two-year standard conflicts with Harbour's seven-year contract, leaving the retention policy unchosen.
+[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-161) (DIS-161) - Still unassigned in Todo since Dec 24 (~6.5 days); the Dec 27 comment reported another occurrence, with no linked PR or confidently matched code found.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-158 Crew availability export for payroll](https://linear.app/tidebreak-demo/issue/DIS-158/crew-availability-export-for-payroll)
+:white_check_mark: [DIS-160 Clock-out records the wrong site after a mid-shift reconnect](https://linear.app/tidebreak-demo/issue/DIS-160/clock-out-records-the-wrong-site-after-a-mid-shift-reconnect)
 
 ## Developer messages
 
