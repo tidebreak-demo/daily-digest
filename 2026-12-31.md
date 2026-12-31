@@ -2,7 +2,7 @@
 
 Squad: #tidebreak-dispatch  
 Date: 2026-12-31  
-Generated at: 2026-12-31 06:03:15 UTC
+Generated at: 2026-12-31 14:02:49 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -21,7 +21,13 @@ Generated at: 2026-12-31 06:03:15 UTC
 
 ## Developer messages
 
-No developer messages were delivered.
+### Tom Lindqvist
+
+🚧 **Needs your next move**
+
+[**Agree how long job photos are kept**](https://linear.app/tidebreak-demo/issue/DIS-159) - [PR #163](https://github.com/tidebreak-demo/dispatch-api/pull/163) has had no human review activity in ~6 days. Could you ask Dan to review it while the lead settles the retention window?
+
+Heads-up for you first - unresolved items may later show in your squad lead's digest.
 
 ## How ShakaFlow decides
 
