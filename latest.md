@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2026-12-31  
-Generated at: 2026-12-31 14:02:49 UTC
+Date: 2027-01-01  
+Generated at: 2027-01-01 06:01:58 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,22 +12,16 @@ Generated at: 2026-12-31 14:02:49 UTC
 
 🚧 **Worth a look**
 
-[**Signature capture returns a blank image on older handsets**](https://linear.app/tidebreak-demo/issue/DIS-164) (DIS-164) - Urgent and still unassigned in Todo since Dec 27 (~3.5 days); a third same-model handset case was reported Dec 30, with no linked PR or confidently matched code found.
+[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-165) (DIS-165) - Urgent, unassigned in Todo since Dec 28 (~4 days), with no code activity; the Dec 31 report says this was the third wrong-site pay report that morning.
 
-[**Reassigned jobs keep notifying the original crew**](https://linear.app/tidebreak-demo/issue/DIS-161) (DIS-161) - Still unassigned in Todo since Dec 24 (~6.5 days); the Dec 27 comment reported another occurrence, with no linked PR or confidently matched code found.
+[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-162) (DIS-162) - Urgent, unassigned in Todo since Dec 25 (~7 days), still with no code activity; three sites are affected, with two more reports from the same depot on Dec 28.
 
 :rocket: **What's done since last digest**  
-:white_check_mark: [DIS-160 Clock-out records the wrong site after a mid-shift reconnect](https://linear.app/tidebreak-demo/issue/DIS-160/clock-out-records-the-wrong-site-after-a-mid-shift-reconnect)
+:white_check_mark: [DIS-159 Agree how long job photos are kept](https://linear.app/tidebreak-demo/issue/DIS-159/agree-how-long-job-photos-are-kept)
 
 ## Developer messages
 
-### Tom Lindqvist
-
-🚧 **Needs your next move**
-
-[**Agree how long job photos are kept**](https://linear.app/tidebreak-demo/issue/DIS-159) - [PR #163](https://github.com/tidebreak-demo/dispatch-api/pull/163) has had no human review activity in ~6 days. Could you ask Dan to review it while the lead settles the retention window?
-
-Heads-up for you first - unresolved items may later show in your squad lead's digest.
+No developer messages were delivered.
 
 ## How ShakaFlow decides
 
