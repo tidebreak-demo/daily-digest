@@ -1,8 +1,8 @@
 # Team Anomalies
 
 Squad: #tidebreak-dispatch  
-Date: 2027-01-01  
-Generated at: 2027-01-01 06:01:58 UTC
+Date: 2027-01-02  
+Generated at: 2027-01-02 06:02:39 UTC
 
 > The people are invented. The pull requests and their dates are real.
 
@@ -12,11 +12,12 @@ Generated at: 2027-01-01 06:01:58 UTC
 
 🚧 **Worth a look**
 
-[**Clock-out records the wrong site after a mid-shift reconnect**](https://linear.app/tidebreak-demo/issue/DIS-165) (DIS-165) - Urgent, unassigned in Todo since Dec 28 (~4 days), with no code activity; the Dec 31 report says this was the third wrong-site pay report that morning.
+[**Duplicate dispatches sent when a partner retries**](https://linear.app/tidebreak-demo/issue/DIS-166) (DIS-166) - Urgent; unassigned in Todo since Dec 29, 2026 (~3d 15h), with no code activity. Priya reported another overnight duplicate on Jan 1 and a Finance double bill.
 
-[**Crews see yesterday's job list after crossing a timezone**](https://linear.app/tidebreak-demo/issue/DIS-162) (DIS-162) - Urgent, unassigned in Todo since Dec 25 (~7 days), still with no code activity; three sites are affected, with two more reports from the same depot on Dec 28.
+[**Photos land on the wrong job after a queue flush**](https://linear.app/tidebreak-demo/issue/DIS-163) (DIS-163) - Todo since Dec 26, 2026 (~6d 15h), still unassigned with no code activity; the Dec 30 report included a photo attached to a damage claim.
 
 :rocket: **What's done since last digest**  
+:white_check_mark: [DIS-161 Reassigned jobs keep notifying the original crew](https://linear.app/tidebreak-demo/issue/DIS-161/reassigned-jobs-keep-notifying-the-original-crew)  
 :white_check_mark: [DIS-159 Agree how long job photos are kept](https://linear.app/tidebreak-demo/issue/DIS-159/agree-how-long-job-photos-are-kept)
 
 ## Developer messages
